@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Dash - Geometry Dash Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="ui-top">
+            <div class="score-display">
+                <h1>OCEAN DASH</h1>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="1000" height="500"></canvas>
+        
+        <div class="ui-bottom">
+            <p id="instruction">Click or Press SPACE to Jump</p>
+            <button id="startBtn" class="btn-play">PLAY</button>
+        </div>
+        
+        <div class="game-over" id="gameOverScreen">
+            <div class="game-over-content">
+                <h2>LEVEL FAILED</h2>
+                <div class="stats-box">
+                    <div class="stat-item">
+                        <span class="stat-label">Score</span>
+                        <span class="stat-value" id="finalScore">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Best</span>
+                        <span class="stat-value" id="bestScoreDisplay">0</span>
+                    </div>
+                </div>
+                <button id="restartBtn" class="btn-restart">RESTART</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
